@@ -8,3 +8,5 @@ author: "Daniel Domínguez Farray"
 {{< include ejercicios/nodoSensor.md >}}
 
 {{< include ejercicios/ejercicioLatex.md >}}
+
+{{< include ejercicios/ejercicioMermaid.md >}}

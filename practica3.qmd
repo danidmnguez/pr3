@@ -10,3 +10,6 @@ author: "Daniel Domínguez Farray"
 {{< include ejercicios/ejercicioLatex.md >}}
 
 {{< include ejercicios/ejercicioMermaid.md >}}
+
+{{< include ejercicios/ejercicioJson.md >}}
+

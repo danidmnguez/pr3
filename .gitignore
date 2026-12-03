@@ -1,0 +1,6 @@
+# Archivos generados por Quarto
+/.quarto/
+*_files/
+
+# Archivo temporal del ejercicio JSON
+prueba_rf.json

@@ -1,0 +1,27 @@
+project:
+  type: default
+
+lang: es
+
+crossref:
+  fig-title: Figura
+  tbl-title: Tabla
+  lof-title: "Listado de Figuras"
+
+format:
+  pdf:
+    documentclass: scrartcl
+    classoption:
+      - numbers=endperiod
+    papersize: a4
+    fontsize: 11pt
+    number-sections: true
+    toc: true
+    toc-title: "Tabla de contenidos"
+    lof: true
+    colorlinks: true
+  html:
+    number-sections: true
+    toc: true
+    toc-title: "Tabla de contenidos"
+    embed-resources: true

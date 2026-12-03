@@ -9,7 +9,10 @@ author: "Daniel Domínguez Farray"
 
 {{< include ejercicios/ejercicioLatex.md >}}
 
-{{< include ejercicios/ejercicioMermaid.md >}}
+\newpage
 
-{{< include ejercicios/ejercicioJson.md >}}
+{{< include ejercicios/mermaid.md >}}
 
+\clearpage
+
+{{< include ejercicios/json.md >}}

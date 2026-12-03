@@ -4,3 +4,5 @@
 
 # Archivo temporal del ejercicio JSON
 prueba_rf.json
+
+**/*.quarto_ipynb

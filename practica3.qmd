@@ -5,3 +5,4 @@ author: "Daniel Domínguez Farray"
 
 \newpage
 
+{{< include ejercicios/nodoSensor.md >}}

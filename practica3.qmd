@@ -14,3 +14,10 @@ author: "Daniel Domínguez Farray"
 \clearpage
 
 {{< include ejercicios/ejercicioJson.md >}}
+
+\newpage
+
+# Referencias {.unnumbered}
+
+::: {#refs}
+:::

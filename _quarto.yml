@@ -3,6 +3,11 @@ project:
 
 lang: es
 
+bibliography: bibliografia/referencias.bib
+csl: bibliografia/ieee.csl
+nocite: |
+  @*
+
 crossref:
   fig-title: Figura
   tbl-title: Tabla
